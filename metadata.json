@@ -1,0 +1,6 @@
+{
+  "name": "Katalog Produk & Keranjang Shopee",
+  "description": "Aplikasi katalog produk dengan fitur keranjang belanja dan checkout terintegrasi langsung ke toko Shopee.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
